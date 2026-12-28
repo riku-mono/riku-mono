@@ -1,9 +1,9 @@
-<a href="https://riku-mono.me/profile"><picture><source media="(min-width: 768px)" srcset="./assets/tiles-side.svg"><img src="./assets/tiles-band.svg" alt="Riku-Mono のプロフィール" align="right"></picture></a>
+<a href="https://riku-mono.me/profile"><picture><source media="(min-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/hero-wide-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-narrow-still.svg"><source media="(min-width: 768px)" srcset="./assets/hero-wide.svg"><img src="./assets/hero-narrow.svg" alt="RIKU-MONO" width="100%"></picture></a>
 
-### 滋賀から東京に来た、Webエンジニア
+滋賀から東京に来た、Webエンジニアです。ディップ株式会社で、フロントエンドからバックエンドまで開発しています。
 
-大学のサークルでWebアプリ開発の楽しさを知り、そのまま仕事にしました。今はディップ株式会社で、toC・toB向けのサービスをフロントエンドからバックエンドまで開発しています。
+Web engineer in Tokyo, working front end to back end at dip Corporation.
 
-I’m a web engineer who moved from Shiga to Tokyo, building consumer and business services at dip Corporation, front end to back end.
+<a href="https://riku-mono.me/posts"><picture><source media="(min-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/link-blog-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/link-blog-narrow-still.svg"><source media="(min-width: 768px)" srcset="./assets/link-blog.svg"><img src="./assets/link-blog-narrow.svg" alt="Blog" width="33.3%"></picture></a><a href="https://riku-mono.me/works"><picture><source media="(min-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/link-works-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/link-works-narrow-still.svg"><source media="(min-width: 768px)" srcset="./assets/link-works.svg"><img src="./assets/link-works-narrow.svg" alt="Works" width="33.3%"></picture></a><a href="https://tools.riku-mono.me"><picture><source media="(min-width: 768px) and (prefers-reduced-motion: reduce)" srcset="./assets/link-tools-still.svg"><source media="(prefers-reduced-motion: reduce)" srcset="./assets/link-tools-narrow-still.svg"><source media="(min-width: 768px)" srcset="./assets/link-tools.svg"><img src="./assets/link-tools-narrow.svg" alt="Tools" width="33.3%"></picture></a>
 
-[ブログ](https://riku-mono.me/posts) · [作品](https://riku-mono.me/works) · [ツール](https://tools.riku-mono.me) · [X](https://x.com/riku_mono_me) · [Zenn](https://zenn.dev/riku_mono) · [Wantedly](https://www.wantedly.com/id/riku_ito_j)
+[X](https://x.com/riku_mono_me) · [Zenn](https://zenn.dev/riku_mono) · [Wantedly](https://www.wantedly.com/id/riku_ito_j)
